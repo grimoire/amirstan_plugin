@@ -184,7 +184,7 @@ bool DeformableConvPluginDynamic::supportsFormatCombination(int pos, const nvinf
         return in[0].type== DataType::kFLOAT && in[0].format == nvinfer1::TensorFormat::kLINEAR;
     case 1:
         return in[1].type == in[0].type &&
-               in[0].format == nvinfer1::TensorFormat::kLINEAR;
+               in[1].format == nvinfer1::TensorFormat::kLINEAR;
     case 2:
         return out[0].type == in[0].type &&
                out[0].format == nvinfer1::TensorFormat::kLINEAR;
